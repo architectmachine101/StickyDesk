@@ -1,0 +1,2 @@
+# StickyDesk
+Sticky notes app
