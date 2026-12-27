@@ -1,0 +1,24 @@
+{
+  "name": "StickyDesk",
+  "short_name": "StickyDesk",
+  "description": "Handwritten sticky notes whiteboard with offline support and Google Drive sync.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16181d",
+  "theme_color": "#16181d",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect x='18' y='18' width='156' height='156' rx='24' fill='%23ffe066'/%3E%3Cpath d='M126 174 L174 126 L126 126 Z' fill='%23e8d75c'/%3E%3Cpath d='M54 72 H138 M54 102 H120' stroke='%2316181d' stroke-width='12' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect x='18' y='18' width='156' height='156' rx='24' fill='%23ffe066'/%3E%3Cpath d='M126 174 L174 126 L126 126 Z' fill='%23e8d75c'/%3E%3Cpath d='M54 72 H138 M54 102 H120' stroke='%2316181d' stroke-width='12' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
