@@ -577,7 +577,7 @@ async function Le(){
         _sdToast("Synced with Google Drive.");
       }catch(err){
         console.warn("Drive sync:",err);
-        _sdToast("Could not sync with Google Drive. Check OAuth origins in Google Cloud Console.",4500);
+        _sdToast("Could not sync with Google Drive: "+(err&&err.message?err.message:String(err)),6000);
       }
     };
     a.boardView.refreshBtn&&!_useDrive&&(a.boardView.refreshBtn.style.display="none");try{const _bk=document.createElement("button");_bk.type="button";_bk.className="tool-btn";_bk.title="Backup / Import JSON";_bk.setAttribute("aria-label","Backup or Import JSON");_bk.dataset.action="backup-panel";_bk.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>';_bk.addEventListener("click",()=>sdBackupPanel(t,a));a.boardView.syncBtn&&a.boardView.syncBtn.parentElement&&a.boardView.syncBtn.parentElement.appendChild(_bk)}catch{}
