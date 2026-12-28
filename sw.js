@@ -1,4 +1,4 @@
-const CACHE_NAME = "stickydesk-shell-v5";
+const CACHE_NAME = "stickydesk-shell-v6";
 const APP_SHELL = ["./", "./index.html", "./manifest.json"];
 
 self.addEventListener("install", (event) => {
